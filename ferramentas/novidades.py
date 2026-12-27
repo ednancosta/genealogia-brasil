@@ -109,7 +109,7 @@ def alertas(texto, pares):
 
 
 def repositorio(raiz=RAIZ):
-    return {str(p.relative_to(raiz)): p.read_text("utf-8") for d in ONDE for p in sorted((raiz / d).rglob("*.md"))}
+    return {p.relative_to(raiz).as_posix(): p.read_text("utf-8") for d in ONDE for p in sorted((raiz / d).rglob("*.md"))}
 
 
 def cmd_ver(args, pares):
