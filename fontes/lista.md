@@ -98,6 +98,7 @@ Todos em PDF, sem cadastro, na página de [bases de dados](https://www.ba.gov.br
 | João José Reis, [*Death is a festival*](https://archive.org/details/deathisfestivalf0000reis) (*A morte é uma festa*) | Testamentos e enterros em Salvador | trechos |
 | Luís Henrique Dias Tavares, *Independência do Brasil na Bahia*, 2005 | Oficiais dos dois lados | trechos |
 | Felisbello Freire, *Historia territorial do Brazil*, 1906 | Sesmarias, com nome e data | pesquisado |
+| João de Lyra Tavares, *Apontamentos para a História Territorial da Parahyba*, 1909 ([vol. 1](https://archive.org/details/tavares-joao-de-lyra-1909-apontamentos-para-a-historia-territorial-da-parahyba-vol-1) e [vol. 2](https://archive.org/details/tavares-joao-de-lyra-1909-apontamentos-para-a-historia-territorial-da-parahyba-vol-2)) | Sesmarias coloniais/imperiais, açudes, sítios e proprietários por município na Paraíba | pesquisado |
 | Stuart Schwartz, *Sugar Plantations in the Formation of Brazilian Society* | Engenhos e lavradores de cana | pesquisado em parte |
 | B. J. Barickman, *A Bahian Counterpoint* | Farinha, fumo e açúcar no Recôncavo | a abrir: só por empréstimo |
 | Antonio da Conceição Nascimento, [*A Irmandade do Glorioso São Bartolomeu de Maragogipe*](https://books.google.com.br/books?id=uO92WpyO9FkC), 2023 | Irmãos e comissões de festa | trechos |
