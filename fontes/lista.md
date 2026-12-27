@@ -100,6 +100,9 @@ Todos em PDF, sem cadastro, na página de [bases de dados](https://www.ba.gov.br
 | Luís Henrique Dias Tavares, *Independência do Brasil na Bahia*, 2005 | Oficiais dos dois lados | trechos |
 | Felisbello Freire, *Historia territorial do Brazil*, 1906 | Sesmarias, com nome e data | pesquisado |
 | João de Lyra Tavares, *Apontamentos para a História Territorial da Parahyba*, 1909 ([vol. 1](https://archive.org/details/tavares-joao-de-lyra-1909-apontamentos-para-a-historia-territorial-da-parahyba-vol-1) e [vol. 2](https://archive.org/details/tavares-joao-de-lyra-1909-apontamentos-para-a-historia-territorial-da-parahyba-vol-2)) | Sesmarias coloniais/imperiais, açudes, sítios e proprietários por município na Paraíba | pesquisado |
+| Irineu Ferreira Pinto, *Datas e Notas para a História da Paraíba* ([vol. 1](https://archive.org/details/datas-de-notas-para-a-histo-ria-da-parai-ba-volume-1_202208) e [vol. 2](https://archive.org/details/datas-e-notas-para-a-histo-ria-da-parahyba-volume-2)) | Cronologia e transcrições documentais da Paraíba | pesquisado |
+| Coriolano de Medeiros, [*Dicionário Corográfico da Paraíba*](https://archive.org/details/DICIONRIOCOROGRFICODAPARABA) | Topônimos, distritos, paróquias e datas de criação municipal | pesquisado |
+| Celso Mariz, [*Apanhados Históricos da Paraíba*](https://archive.org/details/apanhados-histo-ricos-da-parai-ba) | Episódios políticos e administrativos da Paraíba | pesquisado |
 | Stuart Schwartz, *Sugar Plantations in the Formation of Brazilian Society* | Engenhos e lavradores de cana | pesquisado em parte |
 | B. J. Barickman, *A Bahian Counterpoint* | Farinha, fumo e açúcar no Recôncavo | a abrir: só por empréstimo |
 | Antonio da Conceição Nascimento, [*A Irmandade do Glorioso São Bartolomeu de Maragogipe*](https://books.google.com.br/books?id=uO92WpyO9FkC), 2023 | Irmãos e comissões de festa | trechos |
@@ -159,6 +162,8 @@ Onde achar mais: [SciELO Livros](https://books.scielo.org), repositórios da [UN
 | Almanak do Estado da Bahia, na Hemeroteca | 1898 a 1903 | pesquisado |
 | [Indicador Baiano](https://archive.org/details/indicador-baiano-1938) | 1938, com rua e telefone | pesquisado |
 | [Almanak do Pará](https://archive.org/details/almanak-do-para-para-o-anno-bissexto) e [o do ano seguinte](https://archive.org/details/almanach-do-para-de-1869) | 1868 e 1869 | pesquisado |
+| [Almanak Administrativo, Mercantil e Industrial do Estado da Parahyba](https://archive.org/details/almanak-administrativo-mercantil-e-industrial-do-estado-da-parahyba-1899) | 1899 | pesquisado |
+| [Annuario Estatistico do Estado da Parahyba](https://archive.org/details/anuario1930pb) | 1930 | pesquisado |
 | [Almanak Militar e do Ministério da Guerra](https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=829676) | 1857 a 1859: posto, arma e data de cada oficial | pesquisado |
 | [Almanak Laemmert](https://memoria.bn.gov.br/DocReader/docreader.aspx?bib=313394) | Brasil inteiro. Usamos 1908 a 1911 | pesquisado |
 
